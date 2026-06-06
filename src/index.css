@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-violet-500: #7c3aed;
+  --color-brand-violet-600: #6d28d9;
+  --color-brand-violet-700: #5b21b6;
+  --font-serif: "Georgia", Cambria, "Times New Roman", Times, serif;
+}
+
+body {
+  background-color: #0a0a0f;
+  color: #f3f4f6;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f1f2e;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2e2e42;
+}

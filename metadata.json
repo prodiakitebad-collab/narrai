@@ -1,0 +1,6 @@
+{
+  "name": "NarrAI",
+  "description": "Générateur d'histoires interactif chapitre par chapitre, propulsé par l'IA Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
